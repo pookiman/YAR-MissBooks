@@ -1,0 +1,17 @@
+:root {
+  --clr1: rgb(46, 64, 87);
+  --clr2: rgb(196, 122, 83);
+
+  --clr1bg: rgb(235, 238, 242);
+  --clr1bg-light: rgb(246, 247, 249);
+  --clr2bg: rgb(244, 226, 214);
+  --clr2bg-light: rgb(250, 241, 235);
+
+  --gray1: rgb(240, 240, 240);
+  --gray2: rgb(155, 155, 155);
+  --gray3: rgb(44, 44, 44);
+
+  --clr-sale: rgb(214, 48, 49);
+  --clr-expensive: rgb(200, 30, 30);
+  --clr-cheap: rgb(30, 140, 60);
+}

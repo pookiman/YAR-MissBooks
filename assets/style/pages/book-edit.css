@@ -1,0 +1,34 @@
+.book-edit form {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.8em 1.2em;
+    max-width: 700px;
+}
+
+.book-edit label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+    font-weight: bold;
+}
+
+.book-edit label.checkbox {
+    flex-direction: row;
+    align-items: center;
+}
+
+.book-edit input,
+.book-edit select,
+.book-edit textarea {
+    padding: 0.4em;
+    font: inherit;
+    font-weight: normal;
+}
+
+.book-edit .full {
+    grid-column: 1 / -1;
+}
+
+.book-edit .actions button:first-child {
+    margin-left: 0;
+}

@@ -1,0 +1,65 @@
+.book-details > button {
+    margin: 0 0 1em;
+}
+
+.book-details .details-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+}
+
+.book-details .img-container {
+    position: relative;
+}
+
+.book-details .img-container img {
+    width: 220px;
+}
+
+.book-details .info {
+    flex: 1;
+    min-width: 260px;
+}
+
+.book-details h2 {
+    margin-bottom: 0;
+    text-transform: capitalize;
+}
+
+.book-details .subtitle {
+    margin-top: 0.2em;
+    color: var(--gray2);
+}
+
+.book-details .price {
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+.book-details .price.expensive {
+    color: var(--clr-expensive);
+}
+
+.book-details .price.cheap {
+    color: var(--clr-cheap);
+}
+
+.book-details .facts {
+    margin-bottom: 1em;
+}
+
+.book-details .facts li {
+    margin-bottom: 0.4em;
+}
+
+.book-details .facts li > span:first-child {
+    font-weight: bold;
+}
+
+.book-details .tag {
+    margin-left: 0.5em;
+    padding: 0.1em 0.5em;
+    font-size: 0.85em;
+    background-color: var(--clr2bg);
+    border-radius: 10px;
+}

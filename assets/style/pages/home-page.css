@@ -1,0 +1,9 @@
+.home-page {
+    margin-block: 3em;
+    text-align: center;
+}
+
+.home-page h2 {
+    font-size: 2.2em;
+    color: var(--clr1);
+}

@@ -1,0 +1,12 @@
+.long-txt .btn-link {
+    margin: 0 0 0 0.4em;
+    padding: 0;
+    color: var(--clr2);
+    background: none;
+    text-decoration: underline;
+}
+
+.long-txt .btn-link:hover {
+    background: none;
+    color: var(--clr1);
+}

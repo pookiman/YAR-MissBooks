@@ -1,0 +1,26 @@
+.app-header {
+    background-color: var(--clr1);
+    color: var(--clr1bg);
+    padding-block: 0.5em;
+    margin-bottom: 1.5em;
+}
+
+.app-header .main-layout {
+    flex-wrap: wrap;
+    gap: 0.5em;
+}
+
+.app-nav {
+    display: flex;
+    gap: 1em;
+}
+
+.app-nav a {
+    padding: 0.3em 0.2em;
+    border-bottom: 2px solid transparent;
+}
+
+.app-nav a:hover,
+.app-nav a.active {
+    border-bottom-color: var(--clr2);
+}
