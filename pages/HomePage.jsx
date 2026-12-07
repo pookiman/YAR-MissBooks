@@ -1,10 +1,11 @@
+const { Link } = ReactRouterDOM
 
-export function HomePage({ onSetPage }) {
+export function HomePage() {
     return (
-        <section className="home-page">
+        <section className="home-page animate__animated animate__fadeIn">
             <h2>Welcome to Miss Books</h2>
             <p>Your little library: browse, search, add and manage your favorite books.</p>
-            <button onClick={() => onSetPage('book')}>Browse the books</button>
+            <Link to="/book" className="btn">Browse the books</Link>
         </section>
     )
 }

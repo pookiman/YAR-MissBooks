@@ -1,6 +1,3 @@
-.book-details > button {
-    margin: 0 0 1em;
-}
 
 .book-details .details-layout {
     display: flex;
@@ -62,4 +59,15 @@
     font-size: 0.85em;
     background-color: var(--clr2bg);
     border-radius: 10px;
+}
+
+.book-details .details-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 1em;
+}
+
+.book-details .details-nav .btn:first-child {
+    margin-left: 0;
 }

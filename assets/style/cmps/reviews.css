@@ -1,0 +1,94 @@
+.reviews {
+    margin-block: 2em;
+    padding-top: 1em;
+    border-top: 1px solid var(--clr1bg);
+}
+
+.review-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5em;
+    padding: 0.5em 0.8em;
+    margin-bottom: 0.5em;
+    background-color: var(--clr1bg-light);
+    border-radius: 6px;
+}
+
+.review-list .read-at {
+    margin-left: 0.5em;
+    font-size: 0.85em;
+    color: var(--gray2);
+}
+
+.review-list button {
+    margin: 0;
+}
+
+.no-reviews {
+    color: var(--gray2);
+}
+
+.add-review {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.8em 1.2em;
+    max-width: 700px;
+    margin-top: 1em;
+    padding: 1em;
+    background-color: var(--clr1bg);
+    border-radius: 6px;
+}
+
+.add-review h4 {
+    width: 100%;
+    margin: 0;
+}
+
+.add-review label,
+.add-review .rating-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+    font-weight: bold;
+}
+
+.add-review input {
+    padding: 0.4em;
+    font: inherit;
+    font-weight: normal;
+}
+
+.add-review > button {
+    margin: 0;
+}
+
+/* Stars */
+.star-rating {
+    display: flex;
+}
+
+.star-rating button,
+.star-rating button:hover,
+.star-rating button:disabled:hover {
+    margin: 0;
+    padding: 0 0.1em;
+    font-size: 1.3em;
+    color: var(--gray2);
+    background: none;
+    opacity: 1;
+}
+
+.star-rating button.on {
+    color: goldenrod;
+}
+
+.star-rating button:disabled {
+    cursor: default;
+}
+
+.star-rating.editable button:hover {
+    transform: scale(1.2);
+}

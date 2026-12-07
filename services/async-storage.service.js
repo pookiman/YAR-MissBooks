@@ -21,7 +21,8 @@ function get(entityType, entityId) {
 
 function post(entityType, newEntity) {
     newEntity = { ...newEntity }
-    newEntity.id = _makeId()
+    // Keep an id that came from outside (e.g. a Google Books id), otherwise make one
+    if (!newEntity.id) newEntity.id = _makeId()
     return query(entityType).then(entities => {
         entities.push(newEntity)
         _save(entityType, entities)

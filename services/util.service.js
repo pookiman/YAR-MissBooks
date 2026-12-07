@@ -7,7 +7,18 @@ export const utilService = {
     getDayName,
     getMonthName,
     animateCSS,
-    formatPrice
+    formatPrice,
+    debounce
+}
+
+// Returns a version of func that only runs after `wait` ms pass without another call.
+// Typing "harry" quickly calls it 5 times, but func runs once - with "harry"
+function debounce(func, wait = 500) {
+    let timeoutId
+    return (...args) => {
+        clearTimeout(timeoutId)
+        timeoutId = setTimeout(() => func(...args), wait)
+    }
 }
 
 // formatPrice(109, 'EUR') => '€109.00'

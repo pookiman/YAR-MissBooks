@@ -8,6 +8,8 @@ html {
 body {
   margin: 0;
   color: var(--gray3);
+  font-family: "Nunito", sans-serif;
+  background-color: white;
 }
 
 h1,

@@ -1,13 +1,24 @@
 import { bookService } from '../services/book.service.js'
+import { showSuccessMsg, showErrorMsg } from '../services/event-bus.service.js'
 
 const { useState, useEffect } = React
+const { useParams, useNavigate } = ReactRouterDOM
 
-// bookId === null means "add a new book"
-export function BookEdit({ bookId, onSaved, onCancel }) {
+// Route /book/edit adds a new book, /book/edit/:bookId edits an existing one
+export function BookEdit() {
     const [bookToEdit, setBookToEdit] = useState(bookService.getEmptyBook())
+    const { bookId } = useParams()
+    const navigate = useNavigate()
 
     useEffect(() => {
-        if (bookId) bookService.get(bookId).then(setBookToEdit)
+        if (!bookId) return
+        bookService.get(bookId)
+            .then(setBookToEdit)
+            .catch(err => {
+                console.log('Could not load book:', err)
+                showErrorMsg('Book not found')
+                navigate('/book')
+            })
     }, [bookId])
 
     function handleChange({ target }) {
@@ -44,8 +55,14 @@ export function BookEdit({ bookId, onSaved, onCancel }) {
             categories: cleanList(bookToEdit.categories),
         }
         bookService.save(bookToSave)
-            .then(onSaved)
-            .catch(err => console.log('Could not save book:', err))
+            .then(savedBook => {
+                showSuccessMsg(bookId ? 'Book updated' : `Book "${savedBook.title}" added`)
+                navigate('/book')
+            })
+            .catch(err => {
+                console.log('Could not save book:', err)
+                showErrorMsg('Could not save book')
+            })
     }
 
     const { title, subtitle, authors, publishedDate, description, pageCount,
@@ -101,7 +118,7 @@ export function BookEdit({ bookId, onSaved, onCancel }) {
 
                 <div className="actions full">
                     <button>Save</button>
-                    <button type="button" onClick={onCancel}>Cancel</button>
+                    <button type="button" onClick={() => navigate('/book')}>Cancel</button>
                 </div>
             </form>
         </section>

@@ -1,24 +1,28 @@
 .user-msg {
-    background-color: lightgray;
-    padding: .5em 1em;
     position: fixed;
-    bottom: 0;
+    bottom: 1em;
     right: 1em;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: .5em .5em .5em 1em;
     color: white;
     font-weight: bold;
-    border-radius: 2px;
+    background-color: var(--gray2);
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
 }
 
 .user-msg.success {
-    background-color: var(--clr1);
+    background-color: var(--clr-cheap);
 }
 
 .user-msg.error {
-    background-color: var(--clr2);
+    background-color: var(--clr-sale);
 }
 
-
-.user-msg button{
-    float: right;
-    margin: 1em;
+.user-msg button {
+    margin: 0;
+    padding: 0.2em 0.6em;
 }

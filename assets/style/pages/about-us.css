@@ -1,0 +1,16 @@
+.about-nav {
+    display: flex;
+    gap: 1em;
+    margin-block: 1em;
+    border-bottom: 1px solid var(--clr1bg);
+}
+
+.about-nav a {
+    padding: 0.4em 0.2em;
+    border-bottom: 2px solid transparent;
+}
+
+.about-nav a.active,
+.about-nav a:hover {
+    border-bottom-color: var(--clr2);
+}

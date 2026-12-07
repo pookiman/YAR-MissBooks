@@ -1,0 +1,41 @@
+.book-add > .btn {
+    margin-left: 0;
+}
+
+.book-add input[type="search"] {
+    width: 100%;
+    max-width: 500px;
+    padding: 0.6em;
+    font: inherit;
+}
+
+.book-add .loading {
+    color: var(--gray2);
+}
+
+.google-results {
+    max-width: 500px;
+    margin-top: 1em;
+}
+
+.google-results li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5em;
+    padding: 0.3em 0.5em;
+    border-bottom: 1px solid var(--clr1bg);
+}
+
+.google-results li:hover {
+    background-color: var(--clr1bg-light);
+}
+
+.google-results button {
+    flex-shrink: 0;
+    margin: 0;
+    border-radius: 50%;
+    width: 2em;
+    height: 2em;
+    padding: 0;
+}

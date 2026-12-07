@@ -1,3 +1,7 @@
-.book-index .btn-add {
-    margin: 1em 0 0;
+.book-index .index-actions {
+    margin-top: 1em;
+}
+
+.book-index .index-actions .btn:first-child {
+    margin-left: 0;
 }

@@ -15,9 +15,12 @@
 @import 'cmps/book-list.css';
 @import 'cmps/book-preview.css';
 @import 'cmps/long-txt.css';
+@import 'cmps/reviews.css';
 
 /* Pages */
 @import 'pages/home-page.css';
 @import 'pages/book-index.css';
 @import 'pages/book-details.css';
 @import 'pages/book-edit.css';
+@import 'pages/book-add.css';
+@import 'pages/about-us.css';
