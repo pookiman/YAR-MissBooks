@@ -3,6 +3,7 @@ import { storageService } from './async-storage.service.js'
 import { books as demoBooks } from '../books/books.js'
 
 const BOOK_KEY = 'bookDB'
+const SALE_MAX_PRICE = 50
 _createBooks()
 
 export const bookService = {
@@ -10,6 +11,7 @@ export const bookService = {
     get,
     remove,
     save,
+    isOnSale,
     getEmptyBook,
     getEmptyReview,
     getDefaultFilter,
@@ -39,7 +41,7 @@ function query(filterBy = {}) {
                 books = books.filter(book => book.categories.includes(filterBy.category))
             }
             if (filterBy.isOnSale) {
-                books = books.filter(book => book.listPrice.isOnSale)
+                books = books.filter(isOnSale)
             }
             return books
         })
@@ -65,6 +67,11 @@ function save(book) {
     }
 }
 
+// A book is on sale when its price is 50 or lower - in any currency
+function isOnSale(book) {
+    return book.listPrice.amount <= SALE_MAX_PRICE
+}
+
 function getEmptyBook(title = '', amount = '') {
     return {
         title,
@@ -79,7 +86,6 @@ function getEmptyBook(title = '', amount = '') {
         listPrice: {
             amount,
             currencyCode: 'EUR',
-            isOnSale: false,
         },
     }
 }
@@ -156,7 +162,6 @@ function _convertGoogleBook(googleBook) {
         listPrice: {
             amount: utilService.getRandomIntInclusive(20, 200),
             currencyCode: 'EUR',
-            isOnSale: Math.random() > 0.7,
         },
     }
 }

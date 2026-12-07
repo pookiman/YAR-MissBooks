@@ -108,10 +108,6 @@ export function BookEdit() {
                         <option value="ILS">ILS</option>
                     </select>
                 </label>
-                <label className="checkbox">
-                    <input name="isOnSale" type="checkbox" checked={listPrice.isOnSale} onChange={handlePriceChange} />
-                    On sale
-                </label>
                 <label className="full">Description
                     <textarea name="description" rows="4" value={description} onChange={handleChange}></textarea>
                 </label>

@@ -73,7 +73,7 @@ export function BookDetails() {
             {/* key={book.id} restarts the animation for each book */}
             <div className="details-layout animate__animated animate__fadeIn" key={book.id}>
                 <div className="img-container">
-                    {listPrice.isOnSale && <span className="on-sale-badge">On Sale</span>}
+                    {bookService.isOnSale(book) && <span className="on-sale-badge">On Sale</span>}
                     <img src={thumbnail} alt={title} />
                 </div>
 
